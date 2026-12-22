@@ -1,0 +1,8 @@
+id	client	role	state	mfa	permission
+U-01	Aster Works	Staff	Active	Yes	Standard
+U-02	Aster Works	Staff	Active	Yes	Admin
+U-03	Boreal Studio	Support	Active	No	Support
+U-04	Boreal Studio	Staff	Disabled	No	None
+U-05	Cedar Lab	Staff	Active	Unknown	Standard
+U-06	Cedar Lab	Support	Active	Yes	Support
+U-07	Cedar Lab	Staff	Disabled	Yes	Standard

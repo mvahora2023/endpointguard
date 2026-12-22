@@ -1,0 +1,2 @@
+fixtures/*.tsv text eol=lf
+docs/data.js text eol=lf

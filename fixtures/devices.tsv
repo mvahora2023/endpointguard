@@ -1,0 +1,7 @@
+id	client	owner	encryption	updates	evidence
+EP-01	Aster Works	U-01	Yes	Current	Present
+EP-02	Aster Works	U-02	Yes	Current	Present
+EP-03	Boreal Studio	U-03	No	Outdated	Present
+EP-04	Boreal Studio	U-04	Yes	Current	Present
+EP-05	Cedar Lab	U-05	Unknown	Unknown	Missing
+EP-06	Cedar Lab	U-06	Yes	Current	Present

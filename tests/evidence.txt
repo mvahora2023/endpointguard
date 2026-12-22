@@ -1,0 +1,45 @@
+=== Actual local test transcript ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+v24.24.0
+Java source-file execution (in-memory compilation, not standalone javac):
+PASS compliant identity and device
+PASS excess privilege
+PASS disabled MFA
+PASS offboarding / retained access
+PASS missing evidence stays unknown
+PASS outdated unencrypted device
+PASS audit references and outcomes
+PASS fixture dashboard counts
+PASS invalid field unknown
+PASS malformed and duplicate rows rejected
+Wrote docs/data.js; input warnings=0
+5f190268997de3e3583d9f2a393585b78ff6e0f3553c6722281bf445f7c33a57  docs/data.js
+Repeat Java generation and verify byte-identical output:
+Wrote docs/data.js; input warnings=0
+PASS byte-identical Java output
+Node syntax check:
+PASS JS syntax
+PASS Java counts rendered
+PASS inventory rendered
+PASS severity filter
+PASS combined filter
+PASS excess privilege detail
+PASS remediation audit
+PASS escalation audit
+PASS record sort
+PASS offboarding dry-run preview
+PASS audit leaves baseline inventory unchanged
+PASS reset restores original audit
+PASS relative local assets exist; no remote dependencies
+Artifact SHA-256:
+81463c74b375a060307f55cbc6b7ba5ed955123df89461c923afa28c7ce89ab8  fixtures/audit.tsv
+e882fff06103a76ecc6798149f80edd67798ff1238be1d6a8572adfdaf9a79ee  fixtures/devices.tsv
+31e0e30bad94d825ad3040bbc7562df6d185b516683b6fe88282128dba541b9b  fixtures/users.tsv
+a9033fe4cf3ac61755bc2b9473e359792b73e47761c60dae0c1c0e30bb251ba3  docs/app.js
+5f190268997de3e3583d9f2a393585b78ff6e0f3553c6722281bf445f7c33a57  docs/data.js
+04d5759b0d10cfcaa53957f5365236b86e6a2675da0375d8d947e2c9275a24ad  docs/index.html
+1e29a0558f3df2ff55ee769206311355f1053eeb82e37248fd7e7c9e88f78e66  docs/style.css
+Chromium attempted: BLOCKED — /usr/bin/chromium wrapper failed: /usr/lib/chromium/chromium: not found.
+PowerShell and javac executables absent; Windows generator, diagnostics and javac path not run.

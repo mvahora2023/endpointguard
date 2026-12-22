@@ -1,0 +1,4 @@
+id	time	user	action	before	after	result
+A-01	09:00	U-01	Onboarding	None	Standard	Dry-run approved
+A-02	09:05	U-02	Permission review	Admin	Standard	Dry-run proposed
+A-03	09:10	U-04	Offboarding	Standard	None	Dry-run approved

@@ -1,0 +1,50 @@
+Windows owner-provided verification transcript — 2026-12-22
+Source: console output supplied by the project owner after running the packaged Build.ps1.
+Personal prompt, local directory paths and unrelated output omitted; this is a transcription, not a new independent Windows run.
+
+=== ENVIRONMENT CHECK ===
+FOUND: java
+java 21.0.12 2026-07-21 LTS
+Java(TM) SE Runtime Environment (build 21.0.12+7-LTS-205)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.12+7-LTS-205, mixed mode, sharing)
+FOUND: javac
+javac 21.0.12
+FOUND: node
+v24.20.0
+
+=== EndpointGuard ===
+Running project build and tests...
+Generated deterministic fictional TSV fixtures.
+PASS PowerShell fixture byte-for-byte reproduction
+PASS compliant identity and device
+PASS excess privilege
+PASS disabled MFA
+PASS offboarding / retained access
+PASS missing evidence stays unknown
+PASS outdated unencrypted device
+PASS audit references and outcomes
+PASS fixture dashboard counts
+PASS invalid field unknown
+PASS malformed and duplicate rows rejected
+Wrote docs\data.js; input warnings=0
+PASS Java counts rendered
+PASS inventory rendered
+PASS severity filter
+PASS combined filter
+PASS excess privilege detail
+PASS remediation audit
+PASS escalation audit
+PASS record sort
+PASS offboarding dry-run preview
+PASS audit leaves baseline inventory unchanged
+PASS reset restores original audit
+PASS relative local assets exist; no remote dependencies
+Build complete. Open docs/index.html in your browser.
+
+=== VERIFICATION SUMMARY ===
+EndpointGuard BUILD_EXIT_0
+
+Counted PASS lines: 23 (1 fixture reproduction + 10 Java + 12 JavaScript). 
+Successful compilation, syntax check, data generation and exit status are supporting checks, not additional counted PASS lines.
+The Node harness uses a stub DOM; this transcript does not prove full browser interaction or accessibility.
+Owner also supplied screenshots of the regenerated dashboard; screenshots are kept private.

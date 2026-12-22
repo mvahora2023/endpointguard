@@ -1,0 +1,21 @@
+# Local compilation and tools
+build/
+*.class
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+
+# Local-only output / diagnostics and OS metadata
+diagnostics/
+local-output/
+tests/screenshots/
+tests/*.png
+tests/*-desktop.png
+tests/*-mobile.png
+.DS_Store
+Thumbs.db
