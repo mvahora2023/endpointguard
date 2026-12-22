@@ -1,6 +1,6 @@
 # Publish and share safely
 
-Publication-ready source has been reviewed; no repository has been created and no website has been published by this build. Public visibility, source upload, and Pages activation require explicit owner approval. No paid features may be enabled.
+Public visibility, source upload, and Pages activation require explicit owner approval. The portfolio uses free public GitHub Pages. No paid features may be enabled.
 
 1. Review all source and fixture files; keep only the curated publication package. Do not include private files, screenshots, diagnostics, credentials, build/, or the ZIP itself. The Windows evidence is a sanitized owner-supplied transcript.
 2. Sign into GitHub yourself and create a **public** repository named `endpointguard`. Do not enable paid products.

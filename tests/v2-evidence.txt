@@ -1,0 +1,65 @@
+=== Version 2 staged candidate validation ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+v24.24.0
+=== Retained Java tests ===
+PASS compliant identity and device
+PASS excess privilege
+PASS disabled MFA
+PASS offboarding / retained access
+PASS missing evidence stays unknown
+PASS outdated unencrypted device
+PASS audit references and outcomes
+PASS fixture dashboard counts
+PASS invalid field unknown
+PASS malformed and duplicate rows rejected
+=== Data deterministic generation ===
+Wrote /tmp/EndpointGuard-v2-data.js; input warnings=0
+PASS Java output identical
+=== Syntax checks ===
+PASS app syntax
+PASS workspace syntax
+=== Retained Node regressions ===
+PASS Java counts rendered
+PASS inventory rendered
+PASS severity filter
+PASS combined filter
+PASS excess privilege detail
+PASS remediation audit
+PASS escalation audit
+PASS record sort
+PASS offboarding dry-run preview
+PASS audit leaves baseline inventory unchanged
+PASS reset restores original audit
+PASS relative local assets exist; no remote dependencies
+=== New Node workspace checks ===
+PASS compliance chart from fixture
+PASS table view switch
+PASS cards view switch
+PASS severity chart
+PASS interactive severity chart filter
+PASS finding search and cards
+PASS permission comparison
+PASS identity and device search
+PASS wizard before-after preview
+PASS audit search
+PASS reset and immutable inventory
+PASS guided demo starts
+PASS guided permission preview
+PASS guided audit workflow
+PASS guided completion exits
+PASS theme toggle
+PASS theme restored
+
+=== Protected files ===
+533f69a732245ed62d5c20c4610c4e2c70ff7d8c20d8d4b6be051226a1f84de6  scripts/Build.ps1
+19e9f56a1a7a59e5e7ea4d0e2f1ddd90f3c31761ecf87bd08b8333288d4aa97f  scripts/Generate.ps1
+4c37c093c5cd8c37e45903627e6995aa15b75d7f3c7eb1d4c5154606a7ed89c4  src/Lab.java
+81463c74b375a060307f55cbc6b7ba5ed955123df89461c923afa28c7ce89ab8  fixtures/audit.tsv
+31e0e30bad94d825ad3040bbc7562df6d185b516683b6fe88282128dba541b9b  fixtures/users.tsv
+e882fff06103a76ecc6798149f80edd67798ff1238be1d6a8572adfdaf9a79ee  fixtures/devices.tsv
+5f190268997de3e3583d9f2a393585b78ff6e0f3553c6722281bf445f7c33a57  docs/data.js
+PASS PowerShell, Java, fixtures and generated data bytes match reviewed v1
+BLOCKED Chromium launch: installed wrapper reports /usr/lib/chromium/chromium not found (exit 127). No real browser layout or interaction pass claimed.
+NOT RUN PowerShell fixture reproduction for v2 (PowerShell unavailable). Prior v1 Windows evidence preserved.

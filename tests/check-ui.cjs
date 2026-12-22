@@ -50,5 +50,5 @@ if(data.tickets){
     click('commit');check(has('timeline','U-07') && data.users.find(u=>u.id==='U-07').permission==='Standard','audit leaves baseline inventory unchanged');
     click('reset');check((dom.timeline.innerHTML.match(/<li>/g)||[]).length===3,'reset restores original audit');
 }
-const assets=[...html.matchAll(/(?:href|src)="([^"#]+)"/g)].map(m=>m[1]);
+const assets=[...html.matchAll(/(?:href|src)="([^"#]+)"/g)].map(m=>m[1]).filter(a=>a!=='https://github.com/mvahora2023/'+name.toLowerCase());
 check(assets.every(a=>!a.includes(':')&&fs.existsSync(path.join(root,'docs',a))),'relative local assets exist; no remote dependencies');

@@ -33,7 +33,7 @@ with sync_playwright() as p:
         check(page.locator('#finding-table tbody tr').count()==data['metrics']['findings']==7,'Java findings count matches DOM')
         check(page.locator('#metrics strong').all_text_contents()==['4 / 6','3 / 7','7','4'],'Java dashboard metrics match fixture')
         check(page.locator('#users tbody tr').count()==7 and page.locator('#devices .device').count()==6,'identity and device counts')
-        page.select_option('#severity','High');check(page.locator('#finding-table tbody tr').count()==4,'severity filter')
+        page.click('#table-view');page.select_option('#severity','High');check(page.locator('#finding-table tbody tr').count()==4,'severity filter')
         page.select_option('#client','Aster Works');check(page.locator('#finding-table tbody tr').count()==1,'combined client filter')
         page.click('#finding-table [data-select]');check('Excess privilege' in page.locator('#detail').inner_text(),'excess privilege detail')
         page.click('#remediate');check('remediation proposal' in page.locator('#timeline').inner_text(),'remediation audit record')
